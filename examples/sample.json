@@ -1,0 +1,10 @@
+{
+  "test": [
+    "build"
+  ],
+  "build": [
+    "lint"
+  ],
+  "lint": [],
+  "docs": []
+}
